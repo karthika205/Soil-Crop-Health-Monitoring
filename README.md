@@ -1,5 +1,8 @@
 # 🌾 AI-Powered Smart Agriculture & Plant Health Monitoring System
 
+## 🔗 Live Demo
+👉 https://soil-crop-health-monitoring.onrender.com
+
 An intelligent agriculture dashboard that combines crop recommendation, sensor-based analytics, and plant disease detection using AI.
 
 This project is designed to assist farmers with smart decision-making through multilingual support and voice-enabled outputs.
